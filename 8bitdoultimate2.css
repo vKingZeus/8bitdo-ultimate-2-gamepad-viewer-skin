@@ -1,0 +1,43 @@
+/* 8BitDo Ultimate 2 Bluetooth - Skin by Grok & toi (2025) */
+.controller.custom {
+  background: ur[](https://raw.githubusercontent.com/JotaGo/8bitdo-ultimate-2-gamepad-viewer-skin/main/8bitdoultimate2.svg) no-repeat;
+  width: 1200px;
+  height: 700px;
+}
+
+/* L4 R4 arrière */
+.custom .back {
+  display: block !important;
+}
+.custom .l4, .custom .r4 {
+  opacity: 1 !important;
+}
+
+/* Fire Ring RGB qui pulse */
+.custom .stick.pressed ~ .fire-ring,
+.custom .button.pressed ~ .fire-ring {
+  animation: firepulse 0.6s ease-out;
+}
+@keyframes firepulse {
+  0% { filter: brightness(1) hue-rotate(0deg); }
+  50% { filter: brightness(2.5) hue-rotate(90deg); }
+  100% { filter: brightness(1) hue-rotate(0deg); }
+}
+
+/* Bouton Mode (près du port USB) */
+.custom .mode {
+  width: 50px !important;
+  height: 50px !important;
+  left: 575px !important;
+  top: 520px !important;
+  background: ur[](https://i.imgur.com/0z3kW8P.png) no-repeat; /* petite LED */
+}
+.custom .mode.pressed {
+  background: ur[](https://i.imgur.com/X5vN9mK.png) no-repeat;
+}
+
+/* Sticks TMR + look parfait */
+.custom .stick {
+  background: radial-gradient(circle at 30% 30%, #333 10%, #111 80%);
+  box-shadow: inset 0 0 15px rgba(0,255,255,0.3);
+}

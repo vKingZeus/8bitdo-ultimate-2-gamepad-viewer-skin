@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200px" height="700px" viewBox="0 0 1200 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+    <radialGradient id="fireRingGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" style="stop-color:#ff00ff; stop-opacity:0.8"/>
+      <stop offset="50%" style="stop-color:#00ffff; stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#ff00ff; stop-opacity:0"/>
+    </radialGradient>
+</defs>
+
+<!-- Corps principal Ultimate 2 (noir mat 2025) -->
+<g class="body">
+  <path d="M200,150 Q100,200 100,350 Q100,500 200,550 L1000,550 Q1100,500 1100,350 Q1100,200 1000,150 L200,150 Z" fill="#0f0f0f"/>
+  <path d="M180,140 Q90,190 90,350 Q90,510 180,560 L1020,560 Q1110,510 1110,350 Q1110,190 1020,140 L180,140 Z" fill="#1a1a1a"/>
+</g>
+
+<!-- Sticks TMR (avec Fire Ring) -->
+<g class="left-stick">
+  <circle cx="300" cy="350" r="100" fill="#111" stroke="#333" stroke-width="20"/>
+  <circle cx="300" cy="350" r="120" fill="none" stroke="url(#fireRingGrad)" stroke-width="8" class="fire-ring" opacity="0.7"/>
+  <circle cx="300" cy="350" r="70" fill="#222" class="stick"/>
+</g>
+<g class="right-stick">
+  <circle cx="900" cy="350" r="100" fill="#111" stroke="#333" stroke-width="20"/>
+  <circle cx="900" cy="350" r="120" fill="none" stroke="url(#fireRingGrad)" stroke-width="8" class="fire-ring" opacity="0.7"/>
+  <circle cx="900" cy="350" r="70" fill="#222" class="stick"/>
+</g>
+
+<!-- D-Pad -->
+<g class="dpad">
+  <path d="M350,480 L400,480 L400,530 L350,530 Z" fill="#222"/> <!-- bas -->
+  <path d="M350,430 L400,430 L400,480 L350,480 Z" fill="#222"/> <!-- haut -->
+  <path d="M300,480 L350,480 L350,530 L300,530 Z" fill="#222"/> <!-- gauche -->
+  <path d="M400,480 L450,480 L450,530 L400,530 Z" fill="#222"/> <!-- droite -->
+</g>
+
+<!-- Boutons ABXY (couleurs classiques) -->
+<circle cx="850" cy="450" r="45" fill="#e60012" class="a"/> <!-- A rouge -->
+<circle cx="900" cy="400" r="45" fill="#1e7fb8" class="b"/> <!-- B bleu -->
+<circle cx="800" cy="400" r="45" fill="#ffd500" class="y"/> <!-- Y jaune -->
+<circle cx="850" cy="350" r="45" fill="#00a650" class="x"/> <!-- X vert -->
+
+<!-- Bumpers & Triggers -->
+<rect x="250" y="80" width="200" height="60" rx="30" fill="#222" class="lb"/>
+<rect x="750" y="80" width="200" height="60" rx="30" fill="#222" class="rb"/>
+<rect x="200" y="100" width="300" height="100" rx="40" fill="#111" opacity="0.6" class="lt"/>
+<rect x="700" y="100" width="300" height="100" rx="40" fill="#111" opacity="0.6" class="rt"/>
+
+<!-- L4 R4 (boutons arrière) -->
+<rect x="150" y="500" width="80" height="120" rx="40" fill="#1a1a1a" class="l4"/>
+<rect x="970" y="500" width="80" height="120" rx="40" fill="#1a1a1a" class="r4"/>
+
+<!-- Start / Select / Home / Mode -->
+<circle cx="500" cy="350" r="30" fill="#222" class="start"/>
+<circle cx="700" cy="350" r="30" fill="#222" class="back"/>
+<circle cx="600" cy="350" r="40" fill="#333">
+  <path d="M580,330 L620,330 L600,370 Z" fill="#fff" class="home"/> <!-- 8BitDo logo simplifié -->
+</circle>
+<circle cx="600" cy="520" r="25" fill="#111" stroke="#00ffff" stroke-width="4" class="mode"/> <!-- Bouton Mode avec LED cyan -->
+
+<!-- Logo 8BitDo -->
+<text x="600" y="250" font-size="60" fill="#333" text-anchor="middle" font-weight="bold">8BitDo</text>
+</svg>
